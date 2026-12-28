@@ -1,0 +1,23 @@
+# Upstream reference checkouts (read-only)
+upstream/
+upstream_vecshape/
+
+# Generated outputs & caches
+/outputs/
+/models/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Compiled native macOS extensions
+native/build/
+*.dylib
+*.so
+
+# OS & local artifacts
+.DS_Store
+._*
+tests_assets/*.obj
+.ai_memory.md
